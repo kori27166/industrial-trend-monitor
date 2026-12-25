@@ -1,8 +1,8 @@
-# Industrial Trend Brief - 2026-12-24
+# Industrial Trend Brief - 2026-12-25
 
 - Total unique items scanned: **118**
-- High signal (>= 18): **11**
-- Monitor (10–17): **18**
+- High signal (>= 18): **10**
+- Monitor (10–17): **22**
 
 ## 🔥 High Signal
 
@@ -20,8 +20,6 @@
   _C_capital | C - Funding / Acquisition (Google News) | Tags: acquisition_
 - **(22)** [SPIE Nederland strengthens its position in industrial automation and robotics with the acquisition of Duflex B.V - Yahoo Finance](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWmExN2lueDdMZFdEaHd1MHpTTGZUYXZtZDBEdEFyRlFPRUNDSUNuQjR3Zjl3ODNHd3hGMFhybzZXX2d6RjdUd2U1Z25NbHBqaVduMTY2OExEZDh0empab0ZqTnZpWkpUZzE3MVBGNUthd2Vlb05xeTVlbVBNaXZhdzZKUEpjQS1xTnd3UWlJTUt1YmJ6V01yU1lrNUEwc2J3bHg3TWJldzRHSE0?oc=5)  
   _C_capital | C - Funding / Acquisition (Google News) | Tags: acquisition_
-- **(20)** [Rivian’s industrial automation spinoff Mind Robotics secures $500M in funding - SiliconANGLE](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWlRPZDN4M3VPcU54X3FVeXVncFdxdkVvT01aTWI4X2Q3Q2l1dXBpZFhmaUgzR0hXVG9neFh0VWRneVJ5WlNZY3praUdnX0lvR0o5SHBVNUtudkdDSHBzMThPdVBHTk54dWdKR1BYbENsTDZ6QWRsallfcVBQR1lSUUZhUjhRb2kzdmREdm1na0dXaUNnMjRWQ3k0emZDbGtQblJYeHI0N1dVTHRnYWc?oc=5)  
-  _C_capital | C - Funding / Acquisition (Google News) | Tags: funding_
 - **(18)** [Sonepar Expands Industrial Services with EOSYS Acquisition - National Association of Wholesaler-Distributors](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGRZYzJ6UWkxaFA3TUhRREJtQ0stN2VYYmQyeW1ybUQ0QmstUnB4b1ZlMExfLW5sMnZUYTV4dlJGOUI5TFc1RVJmMjZXdEZnODRIaVgxMTZGLUJ2dktPeVJSWnBYc1o1U2VMaEJTX2M1akRmQjdwMTlmTDdkak5NaDhpV1J4UkJYNXZXYlVUT0JTdw?oc=5)  
   _C_capital | C - Funding / Acquisition (Google News) | Tags: system_integrator, acquisition_
 - **(18)** [Exotic Automation Names New CEO Following VAD Merger - National Association of Wholesaler-Distributors](https://news.google.com/rss/articles/CBMiigFBVV95cUxQc2VNd21SNFBXZjZzSlcwRmpnOVVKSXMzT3ZOMEFHVkRtSjExRTQwUlhEdjNTd0pMejZLNk1yRDF1Ym9EU1oxM2FBSnBNZWVfaHI1UkI5YzM2ZVBIYVRHeFNJTV9BSnBIQ2xvREVqaGJSeFVLVlpROHNOYkRxTWFoWkdyTEM5SC1PRmc?oc=5)  
@@ -37,17 +35,25 @@
   _D_tech_trends | D - Digital Twin / Reality Capture (Google News) | Tags: tender_project_
 - **(17)** [Advancing Industrial Automation with AI-Powered Machine Vision - Tech Briefs](https://news.google.com/rss/articles/CBMivgFBVV95cUxONXVuUEhWbjkteHI5T0J1ME9mV0g2Um91WXFwUGZyWnBmZzR0dmtwM1Q1Uko4cTY1dkh5ZGhybzhmUzM3NWhxWngwc3Z2Wm4zMExxbVQzdE9TbmJ1VFEyLWs1dWRVUEl2VkpmOTdTLUV2LWoyVHJkZklzT1BwOWdGaE1vSGhUcnc0aTZST0haam50WEx2M3VSLU1lRl9MbHNsZDRKVFVETXVoRkY4a0NiSTJNX3FYeV9KU3ptWC13?oc=5)  
   _D_tech_trends | D - Machine Vision / Edge AI (Google News)_
+- **(15)** [Construction Decisions Are Only as Good as the Reality They’re Based On – How Lidar Enables Reliable Construction Digital Twins - Hesai Technology](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUkthNUpkNVlmTTFld1IwYkZ5STZzYXllRGJZZzJES0pFbEJKNG9LWjdiVUstTk1odkNaRVJJTkgtX29ud3poRVd1cUY1RFhfcDZXcnFwX3NpTkwzTFU4cmpxS2tDZUJyaTIzeE02MXFTbFpQVlVZUm15QXI3SEpkdXg5Y19ySTZuTllhcHVzVF9LUGpmU2xCTkR5Y1B3ZTZCclgwb2duNUpkXzVndlBmTEhFbkVIQm1yR3Jwdmx0ampqWVhibUdpcXpkMXFaWnlaZmVMblN0VUMzek5DN3VyNTFqZnAxQQ?oc=5)  
+  _D_tech_trends | D - Digital Twin / Reality Capture (Google News)_
 - **(15)** [Unlocking edge AI for industrial machine vision - Engineer Live](https://news.google.com/rss/articles/CBMifkFVX3lxTE5yaklvbkdHOV9LU1JNSWZvY051c1QxSFBod3ZaZkpGT1pNSWx2ZzJocjBvRlBDdE1lRmdFbFhyR0tSNTdoWjIzRTVfcEZwenNqSE5NR28tM2t2Y0NCMEhmV0FPRVBFV0hraDI3dENDcE53bGx1TUpFLTVIeWJZdw?oc=5)  
+  _D_tech_trends | D - Machine Vision / Edge AI (Google News)_
+- **(15)** [Edge AI Software Market Growth Accelerates as 5G, IoT and Industrial Automation Enable Real-Time Intelligence - Yahoo Finance UK](https://news.google.com/rss/articles/CBMihgFBVV95cUxQU1h0TXQwMEpzZnFWOUM3ZmttZDVRVU10QzcwU3FXQk1uT0FmeUV3RDdWejFZTTVfNTNheHZvSktaYUxXWHFYVHJpMmpacUREb21WZ1B4ZDZYS0dJRjBWcDZ1bjNkSElJbThpa2VrX1NycDBKTjBfNG9OaVp1RV9uZFlxcFFIQQ?oc=5)  
   _D_tech_trends | D - Machine Vision / Edge AI (Google News)_
 - **(13)** [CIC Global AI and Smart Construction Conference and Exhibition 2026 Concludes Successfully with Over 12,000 Visits - Plataforma Media](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeV9wS0ZsZkhaVmZTTEFzWEhvX1ZDTE4waEVUZE9kZWNFQnN2bzZrT01GaEFYTW4wcnNTTGVPWThmUU9EallZNlBvb1M1UThNM245akxMc0tZUDhjY25xMm5BNW5SaWxoY3NPaEhOWGRaSERKNzVuZ1NNWWhSa0ktanQ5cTRsVUR1eEZDQkZ3TV9fRl9XZVUtS09JbUo2dktDSGdwbVo2ZlFCODctem50eXVGVWdCajB5bl95LWk4TGlldGVWRVJCWGdaM192NTlqY0M3YkhpcXFRQXJkd0p0akhia3U5SkVCUnFwYkNLNW5hQQ?oc=5)  
   _A_global_market | A - Smart Construction / Site Monitoring (Google News) | Tags: construction_project_
 - **(13)** [Moscow launches smart construction site - Smart Cities World](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOE8wb2lJWXpBNy1rMG1ZX0k4YmpPNklORmZLZWQ4OV9pNkZmVXhaVHFkMFNNbGhCZUZWQmx0WVpKdjBpSXVrZGVQVW5EcUtOZURvLUNpcFQyaXpWd3FEVlRQSFlEOEhMekZwaU1UQ2NrS1dPVldxeWxtVk5LaWYwcjdYUmtRbjNSLVE?oc=5)  
   _A_global_market | A - Smart Construction / Site Monitoring (Google News) | Tags: construction_project_
+- **(13)** [Rethinking Edge AI Economics: Making Computer Vision More Affordable - embedded.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxNT0NaZnV6ZWs1QnhZMWVRX2JaUDkzSWhXLWtjb3ZINTlZLXlVZ2djdGRDSy1MaHBMODZaNWNfYUktWHlCMHFldVh1VWxOaHJXNENHTU5EMF81b1JXTWRsRXoxQTRxNjFicXNsLXFJeHBNaDc5bVRSZXk2TDYwQkZDb2YwaFkxV2xCOWhBRUlMRjlwYUZRYWFxUQ?oc=5)  
+  _D_tech_trends | D - Machine Vision / Edge AI (Google News)_
 - **(12)** [Ekoscan acquires 100% of Cybenergy for advanced robotics - Inspenet](https://news.google.com/rss/articles/CBMidEFVX3lxTE9iRWU3OE5ITGF1VEc4bTQ2dktfMWZuM1Jvck8yeGdWZXlZUzR0N0NnTk4xeUk0QWJqdnJHQkk0VVZUa0lBY25PQU9RQWVrdHU1V3J1eFNVbWVRSFMtX3FwLTdFS21IZDhlYkxWSDdHcEI0emZF?oc=5)  
   _A_global_market | A - Industrial Inspection / Remote Inspection (Google News) | Tags: acquisition_
 - **(12)** [Allsides 3D Digital Twin Factory gets underway, in partnership with Nvidia for Physical AI on an industrial scale - Il Sole 24 ORE](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNWM5Z1JCM1AyZUVMN1FPdXpvcDdSRHctLVhTRzlnMUZqTUhRWDVsa1U3Sk4ybVFaYmczXzVzTTR5b29HbHJjd2V1YUljUlhqMnNLQmRxeW5uMUoya3NSNFFXNnQ5YXQzN3pRTHlCbTdhc2pCaExITkhuem8tclozTkZydU56bUxqUFZyMy1oUGF6amdyV0hpTTBrc0NZenhaNWo4R29fT3p4ZXZHT192UDVYRkhkZw?oc=5)  
   _D_tech_trends | D - Digital Twin / Reality Capture (Google News)_
 - **(12)** [Duravant completes acquisition of Matthews Automation Solutions - The Robot Report](https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTNYeTFvN0R5UEtHcjRTb3Z2YmpLWWc4Q1NxRHJwc1hwRFdyb1pqNWkwS0pRREM5Z0RXekFHN2VQN2g0eEtRNWFLdUNMODM1OTM3YUlUd3FEdjhlMUU5WjZDZVJXemZ3U0tZS3A2b1VDamx1OWMwV1F1S090eUx2bDIycDNienFLWW9hbWVPTjFReVgyWjNV?oc=5)  
+  _C_capital | C - Funding / Acquisition (Google News) | Tags: acquisition_
+- **(12)** [Exotic Automation Names New CEO Following Merger - Industrial Distribution](https://news.google.com/rss/articles/CBMipgFBVV95cUxNSzRPakc1bkRlUlE4enNzUVQxLS1mYVE4Q0NOUjYyY0hMT0kwM2RZRW1tM0QwdG4tWjc0V3Roc2RsaG9pWnFKUVlSbjEzdGNjYldRWlNGcGctSmRka0thTk52MDlTTlJxNjAtTzh5LWg2d3dEVy1CSTk0N0x0UkEtZkM1b2JZdWFLRjdtd005TVVaMFlDWVViQjAxUS13dVhDOXZCVGFB?oc=5)  
   _C_capital | C - Funding / Acquisition (Google News) | Tags: acquisition_
 - **(12)** [Analysis: Rockwell's Agilox acquisition brings AI-powered robots — and a Wi-Fi wager - Fierce Network](https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHlMbm9CTThsT1cyUGVSMWVRZlFnSU9nLWRyQmphVGZJVEFiT1BJNG5OUjZQdDF0bEp4MnN5b0dkelljbVR3MkNCVmtLQTRhM0VyZWZLc3JnZE82OXdERGwxQlBxZ2s4YzF4LUdLbzBPYmc5TFVsamtUNWwwWTQ2dm0zRTluNzhMNUFkUGI3dDlQbHctTTRQLU5LTjdkVGwydjNWZmxBYzB2bjhPY2w0NndTdXFNRUZQS0E?oc=5)  
   _C_capital | C - Funding / Acquisition (Google News) | Tags: acquisition_
@@ -62,10 +68,6 @@
 - **(10)** [Bureau Veritas adopts Nolvis X1 drones for safer ship and offshore inspections - Robotics & Automation News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2dJN3d0UUEzWFZKbHV5OE1uNlJsa2RMTW1jcDZ4TDkzVUQ5YWU4NTVEdWk1X25wTTlCbWt1allzNU9mdV8yVWhpLS1pbzVYVVBzMlNtM2swenZzd2tYQjh3Skk0LXZ4MXhzd1J2SmdxaERZbUE5MEd0NEJWRDVJUndJOGVweEVZWkczeWFPbXhxX3g3bWU3Mzh6Y09QMmxfaDI2YUJac1FGcmkxZFJ2dU1YRnB1cUlZYi1GRkhNUjhrc1NZNlk1SnZoc2FESnRR?oc=5)  
   _A_global_market | A - Industrial Inspection / Remote Inspection (Google News) | Tags: enterprise_deployment_
 - **(10)** [Physical AI funding surged in 2026, driven by Bezos’ Prometheus startup - Manufacturing Dive](https://news.google.com/rss/articles/CBMipAFBVV95cUxPWENpYjVOUVRLcnZPaS1wbzY4MEItdDVsVzl2QWxQYS01RUl6RndOemZ0LTFsVTE1S01INXhILU1fbUlveHNJaEtfbW5LTXRadlViMmM0eDh3NTd5MmR5N2hqcDd5d2NTalUxdmNaSm52SGJkRVZCdzEtT3JYbkxVOTcwbHR0Wjl6N29MWnQ0ME9oWGVIUWFRNmlvVXNnTnRJQ1ZzUA?oc=5)  
-  _C_capital | C - Funding / Acquisition (Google News) | Tags: funding_
-- **(10)** [The Week's Top Funding for Robotics, Automation, and Physical AI - A3 Association for Advancing Automation](https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVlrTFBTdGlKWW1ETXZFUnY5WENWOXJLQkVraGw4TlJOQnFLSU1DSGU5ZHZfSC04NzNrTHRoNjY5cWp1Z2I0OVJheHY3enlwZmszUVJNUUVSdkNMdDhpVkp4SUI2NzBNSU5OT0JjRlFlNmlONllheHlpZXI5TG1sMjhxWEhicmRHNGlMbHRQUlZlRnQ3M1JzVDdEVHRGZktWSFNEcGxxSVlRQWRrY2VVOXNyeXUwN0VJTl9WSHNveUpBaEVIOGxwWk1NV28ydw?oc=5)  
-  _C_capital | C - Funding / Acquisition (Google News) | Tags: funding_
-- **(10)** [Standard Bots Announces $200 Million in Funding as it Expands Manufacturing - Automation World](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb3BVa0EzekNsN0NlaVlUNEZSeEZGTHRRZ05rMzRfMHNfZDEtSkMxU2M1TjNablRDZUdJYUlyQWlrNFhNeEwxVDEzckFYN192WG5FM19LUzFud0pPTUkzdFJLR3JNcnNqWmJFa28wY0Fhc3BSdW1BVEhoc2FNZFdVU3QyaEZsSnBfaDI2Y3N6cktnWXgzdWtCV0x2RzdSbmw3Z0JILWVKNjRuYS1oakNyaVlmQWozWjRsdUlVRDIwcVZqbk9RS2l4Wk1qaUdRbExLOVdFdFhUZkhyZw?oc=5)  
   _C_capital | C - Funding / Acquisition (Google News) | Tags: funding_
 
 ## Notes
